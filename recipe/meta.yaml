@@ -1,5 +1,5 @@
 {% set name = "herepy" %}
-{% set version = "3.7.0" %}
+{% set version = "3.7.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 23b21e9b351ee5c35c77917b823d4f2cb6fd4a5b67ae24cc29b4ab86f42f140c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: ed7c0a982fcdc5cbdae6f61dd7b85a930f2845acb405004dc5ccb14cbe1c63a1
 build:
   noarch: python
   number: 0
